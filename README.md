@@ -6,7 +6,7 @@ This project analyzes the relationship between drug-related crashes and overdose
 
 ### Proposition
 
-Locality-years with higher numbers of drug-related crashes tend to have higher overdose ED visit rates.
+Virginia locality-years with higher numbers of drug-related crashes tend to have higher overdose ED visit rates.
 
 ### Data Sources
 
